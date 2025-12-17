@@ -1,0 +1,128 @@
+@import url("reset.css");
+.wrapper {
+    text-align: center;
+padding: 100px 0;
+}
+.big-title {
+  font-size: 36px;
+  font-weight: 800;
+margin-bottom: 70px;
+}
+/* .register {
+} */
+
+.register__container {
+    margin: 0px auto;
+text-align: center;
+   font-family: "Lato", sans-serif;
+}
+.title {
+    font-size: 32px;
+       font-weight: 800;
+}
+.register__title {
+    margin-bottom: 20px;
+}
+.register__text {
+margin-bottom: 110px;
+color: rgba(0, 0, 0, 0.705);
+}
+.register-items {
+    display: flex; 
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+  justify-content: space-between;
+  gap: 50px;
+ margin-bottom: 80px;
+}
+.information {
+    /* background-color: blueviolet; */
+flex-basis: 640px;
+ 
+}
+.information__title {
+margin-bottom: 35px;
+text-align: left;
+}
+.information__text {
+text-align: left;
+margin-bottom: 90px;
+color:rgba(0, 0, 0, 0.705);
+}
+span {
+    font-weight: 700;
+    text-decoration: underline;
+    color: black;
+}
+span:hover {
+    color: #3a0000;
+}
+.info-fields {
+    /* background-color: rgba(93, 250, 88, 0.39); */
+max-width: 640px;
+   display: flex;
+   flex-wrap: wrap;
+    justify-content: space-between;
+gap: 50px 20px;
+margin-bottom: 60px;
+}
+
+.info-fields__field {
+   flex-basis: 310px;
+}
+.info-fields__field--big {
+    flex-basis: 100%;
+}
+.info-fields__input {
+    height: 35px;
+    border-bottom: 1px solid rgba(33, 33, 34, 0.178);
+}
+
+.information__account {
+    background-color: black;
+padding: 10px;
+max-width: 250px;
+color: white;
+}
+.information__account:hover {
+    background-color: rgba(0, 0, 0, 0.695);
+}
+.discont {
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.045);
+    flex-basis: 500px;
+}
+.discont__img {
+text-align: right;
+}
+.discont__hot {
+    padding: 5px;
+    background-color: rgba(248, 4, 4, 0.986);
+    color: white;
+    line-height: 1.3;
+    border-radius: 4px;
+    position: absolute;
+top: 45%;
+left: 13%;
+}
+.discont__text {
+    position: absolute;
+   
+left: 13%;
+line-height: 1.2;
+bottom: 13%;
+text-align: left;
+}
+
+
+
+.infofields__input::placeholder {
+    transition: opacity 0.5s;
+}
+.info-fields__input:focus::placeholder {
+    opacity: 0;
+}
+
+
+
